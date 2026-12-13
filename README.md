@@ -14,3 +14,8 @@ Methods: `sendText, sendImage, sendVideo, sendAudio, sendDoc, listDevices, creat
 Written from the official reference. **Not executed**: PHP was not available in the build environment, so there is neither a syntax check nor a live test. The equivalent [Node.js SDK](https://github.com/whats360-api/whats360-nodejs-sdk) has mock tests. Treat this as an example until you run it.
 
 Never commit your token. WhatsApp: https://wa.me/whats360.live · Direct chat support: https://wa.me/201234567890 · info@whats360.live
+
+## Contact / التواصل
+
+- Whats360 business WhatsApp: **+201030741766**
+- WhatsApp link: **https://wa.me/201030741766**
